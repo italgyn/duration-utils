@@ -7,7 +7,7 @@ A small TypeScript library for parsing and formatting durations like `1h 30m`. N
 Install directly from GitHub:
 
 ```bash
-npm install github:YOUR_USERNAME/duration-utils
+npm install github:italgyn/duration-utils
 ```
 
 ## Usage
